@@ -31,3 +31,4 @@ You also have access to add cocktails and Meals to the website as a supporter. P
 
 ## Design
 Figma: `https://www.figma.com/file/ebvFDDSeNS1V6CEr8RMW53/Идеи-дизайна-10-Elephants?node-id=0%3A1`
+https://dribbble.com/shots/5715496-Recipe-App-Design-Concept
